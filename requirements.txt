@@ -1,0 +1,6 @@
+numpy
+scipy
+ortools
+pulp
+numpyro
+jax[cpu]
